@@ -5,4 +5,10 @@ function gps() {
 }
 function camera () {
     //cameragit
+    //bug fixed
 }
+
+function login () {
+    //login
+
+    }git
