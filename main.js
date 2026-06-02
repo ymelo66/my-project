@@ -1,5 +1,8 @@
 //comentario 
 //comentario 1  
-function login() {
-    //desarrollo
+function gps() {
+    //gps finished
+}
+function camera () {
+    //cameragit
 }
